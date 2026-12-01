@@ -1,0 +1,6 @@
+{
+  "name": "Kreta 7-Fehler-Checkliste 2027 – Editorial PDF Studio",
+  "description": "Druckfertiges 10-seitiges DIN-A4-Editorial-PDF und interaktive Vorschau: Die 7 teuersten Fehler beim Immobilienkauf & Auswandern auf Kreta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

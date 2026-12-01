@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif-editorial: 'Playfair Display', 'DejaVu Serif', Georgia, serif;
+    --font-sans-editorial: 'Plus Jakarta Sans', 'DejaVu Sans', system-ui, -apple-system, sans-serif;
+    --font-mono-editorial: 'JetBrains Mono', 'DejaVu Sans Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans-editorial);
+    background-color: #F4F1EA;
+    color: #1E293B;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-editorial-serif {
+  font-family: var(--font-serif-editorial);
+}
+
+.font-editorial-sans {
+  font-family: var(--font-sans-editorial);
+}
+
+.font-editorial-mono {
+  font-family: var(--font-mono-editorial);
+}
+
+.a4-sheet {
+  width: 210mm;
+  height: 297mm;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+  break-after: page;
+}
+
+.a4-sheet:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #FFFFFF !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-container {
+    padding: 0 !important;
+    margin: 0 !important;
+    gap: 0 !important;
+    display: block !important;
+    background: transparent !important;
+  }
+
+  .a4-scale-wrapper {
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  .a4-sheet {
+    box-shadow: none !important;
+    margin: 0 !important;
+    transform: none !important;
+  }
+}
